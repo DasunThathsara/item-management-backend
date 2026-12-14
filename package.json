@@ -1,0 +1,1 @@
+{"name":"inventory-api","version":"1.0.0","type":"module","scripts":{"dev":"node --watch src/index.js","start":"node src/index.js","test":"node src/validation.test.js","smoke":"node src/smoke.js"},"dependencies":{"cors":"^2.8.5","dotenv":"^16.4.7","express":"^4.21.2","helmet":"^8.0.0","mongoose":"^8.9.5","zod":"^3.24.1"}}
