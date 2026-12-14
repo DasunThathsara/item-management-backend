@@ -15,12 +15,11 @@ The database name is explicitly set to `inventory_db`. MongoDB Atlas must allow 
 Use install command `npm ci` and start command `npm start`. No build step is needed. Set these environment variables in your hosting platform:
 
 - `MONGODB_URI`: MongoDB connection string.
-- `CLIENT_ORIGIN`: frontend origin, for example `https://your-frontend.example.com`, without a trailing slash.
 - `PORT`: supplied by the host, or defaults to 4000.
 - `JWT_SECRET`: a random secret of at least 32 characters. Use the same secret across backend instances.
 - `ADMIN_EMAIL` and `ADMIN_PASSWORD`: create the initial login account on startup. Password must contain 12-256 characters. The local `.env` already has generated credentials. Passwords are stored as salted scrypt hashes in MongoDB. These variables only create a missing account; changing them does not reset an existing password.
 
-Keep `.env` out of Git. Rotate credentials shared in chat before deployment. The backend serves JSON only and does not require frontend files.
+The API allows cross-origin requests from any origin. Keep `.env` out of Git. Rotate credentials shared in chat before deployment. The backend serves JSON only and does not require frontend files.
 
 ## Checks
 

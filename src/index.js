@@ -8,7 +8,7 @@ import { initializeAuth, loginLimiter, login, register, refresh, requireAuth, me
 
 const app = express();
 app.use(helmet());
-app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173' }));
+app.use(cors({ origin: '*' }));
 app.use(express.json({ limit: '100kb' }));
 // Keep the previous collection so existing household items remain available.
 const Item = mongoose.model('Product', new mongoose.Schema({
